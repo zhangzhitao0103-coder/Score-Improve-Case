@@ -1,5 +1,5 @@
 window.CASE_DATA = {
-  "generatedAt": "2026-10-30T09:04:45.741Z",
+  "generatedAt": "2026-11-26T10:13:57.710Z",
   "provinces": [
     "北京",
     "天津",
@@ -404,6 +404,17 @@ window.CASE_DATA = {
               "province": "海南",
               "scoreText": "40分到76分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "李荟乐_海南_40分到76分_nov2026_a953c1346bb0aa1ae3b6c860",
+              "fileName": "李荟乐｜海南｜40分到76分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a953c1346bb0aa1ae3b6c860.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a953c1346bb0aa1ae3b6c860.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-a953c1346bb0aa1ae3b6c860.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-a953c1346bb0aa1ae3b6c860.jpg",
+              "province": "海南",
+              "scoreText": "40分到76分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -902,6 +913,28 @@ window.CASE_DATA = {
               "province": "江苏",
               "scoreText": "70分到82分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "李荟乐_山东_68分到90分_nov2026_ce61f0a3dbe1efd11073bab4",
+              "fileName": "李荟乐｜山东｜68分到90分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ce61f0a3dbe1efd11073bab4.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ce61f0a3dbe1efd11073bab4.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-ce61f0a3dbe1efd11073bab4.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-ce61f0a3dbe1efd11073bab4.jpg",
+              "province": "山东",
+              "scoreText": "68分到90分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "李荟乐_江苏_70分到82分_nov2026_5f39a5f201311606778944e3",
+              "fileName": "李荟乐｜江苏｜70分到82分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5f39a5f201311606778944e3.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5f39a5f201311606778944e3.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-5f39a5f201311606778944e3.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-5f39a5f201311606778944e3.jpg",
+              "province": "江苏",
+              "scoreText": "70分到82分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -1505,6 +1538,17 @@ window.CASE_DATA = {
               "province": "浙江",
               "scoreText": "59分到75分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "杨翌_云南_50分到63分_nov2026_c7d7116f38dbafcb9c134fb0",
+              "fileName": "杨翌｜云南｜50分到63分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c7d7116f38dbafcb9c134fb0.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c7d7116f38dbafcb9c134fb0.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-c7d7116f38dbafcb9c134fb0.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-c7d7116f38dbafcb9c134fb0.jpg",
+              "province": "云南",
+              "scoreText": "50分到63分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -1824,6 +1868,17 @@ window.CASE_DATA = {
               "province": "江西",
               "scoreText": "60分到86分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "杨翌_江苏_63分到85分_nov2026_a8ea31503915575a041191fb",
+              "fileName": "杨翌｜江苏｜63分到85分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a8ea31503915575a041191fb.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a8ea31503915575a041191fb.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-a8ea31503915575a041191fb.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-a8ea31503915575a041191fb.jpg",
+              "province": "江苏",
+              "scoreText": "63分到85分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -3520,6 +3575,17 @@ window.CASE_DATA = {
               "province": "山西",
               "scoreText": "33分到70分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "冷士强_广东_35分到61分_nov2026_02656fdf4c85649868499ef8",
+              "fileName": "冷士强｜广东｜35分到61分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-02656fdf4c85649868499ef8.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-02656fdf4c85649868499ef8.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-02656fdf4c85649868499ef8.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-02656fdf4c85649868499ef8.jpg",
+              "province": "广东",
+              "scoreText": "35分到61分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -4129,6 +4195,17 @@ window.CASE_DATA = {
               "province": "广东",
               "scoreText": "43分到74分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "冷士强_福建_45分到70分_nov2026_1e75ecd26f8a9ea5c7736d25",
+              "fileName": "冷士强｜福建｜45分到70分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1e75ecd26f8a9ea5c7736d25.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1e75ecd26f8a9ea5c7736d25.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-1e75ecd26f8a9ea5c7736d25.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-1e75ecd26f8a9ea5c7736d25.jpg",
+              "province": "福建",
+              "scoreText": "45分到70分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -6705,6 +6782,17 @@ window.CASE_DATA = {
               "province": "浙江",
               "scoreText": "68分到75分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "李珊玥_浙江_68分到75分_nov2026_e34a636530a0ed23c66969f2",
+              "fileName": "李珊玥｜浙江｜68分到75分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-e34a636530a0ed23c66969f2.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-e34a636530a0ed23c66969f2.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-e34a636530a0ed23c66969f2.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-e34a636530a0ed23c66969f2.jpg",
+              "province": "浙江",
+              "scoreText": "68分到75分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -7544,6 +7632,28 @@ window.CASE_DATA = {
               "province": "江苏",
               "scoreText": "68分到78分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "张志浩_广东_66分到76分_nov2026_1bf59789e165203b9d78a95a",
+              "fileName": "张志浩｜广东｜66分到76分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1bf59789e165203b9d78a95a.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1bf59789e165203b9d78a95a.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-1bf59789e165203b9d78a95a.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-1bf59789e165203b9d78a95a.jpg",
+              "province": "广东",
+              "scoreText": "66分到76分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "张志浩_江苏_68分到78分_nov2026_dd121ec4a47e4d2e9e8e9a41",
+              "fileName": "张志浩｜江苏｜68分到78分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-dd121ec4a47e4d2e9e8e9a41.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-dd121ec4a47e4d2e9e8e9a41.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-dd121ec4a47e4d2e9e8e9a41.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-dd121ec4a47e4d2e9e8e9a41.jpg",
+              "province": "江苏",
+              "scoreText": "68分到78分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -11206,6 +11316,17 @@ window.CASE_DATA = {
               "province": "江苏",
               "scoreText": "70分到119分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "高昕_山西_82分到110分_nov2026_4a0ef0ee1a57ad0b0cd1ea6c",
+              "fileName": "高昕｜山西｜82分到110分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4a0ef0ee1a57ad0b0cd1ea6c.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4a0ef0ee1a57ad0b0cd1ea6c.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-4a0ef0ee1a57ad0b0cd1ea6c.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-4a0ef0ee1a57ad0b0cd1ea6c.jpg",
+              "province": "山西",
+              "scoreText": "82分到110分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -13154,6 +13275,61 @@ window.CASE_DATA = {
               "province": "天津",
               "scoreText": "37分到96分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "胡源_内蒙古_45分到90分_nov2026_c20abcece43ab4b0c9d6ef84",
+              "fileName": "胡源｜内蒙古｜45分到90分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c20abcece43ab4b0c9d6ef84.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c20abcece43ab4b0c9d6ef84.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-c20abcece43ab4b0c9d6ef84.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-c20abcece43ab4b0c9d6ef84.jpg",
+              "province": "内蒙古",
+              "scoreText": "45分到90分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_四川_45分到85分_nov2026_cc152872512c58ad71d4d747",
+              "fileName": "胡源｜四川｜45分到85分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-cc152872512c58ad71d4d747.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-cc152872512c58ad71d4d747.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-cc152872512c58ad71d4d747.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-cc152872512c58ad71d4d747.jpg",
+              "province": "四川",
+              "scoreText": "45分到85分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江苏_45分到94分_nov2026_1c6372c2a0d50ac5426c377c",
+              "fileName": "胡源｜江苏｜45分到94分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1c6372c2a0d50ac5426c377c.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1c6372c2a0d50ac5426c377c.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-1c6372c2a0d50ac5426c377c.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-1c6372c2a0d50ac5426c377c.jpg",
+              "province": "江苏",
+              "scoreText": "45分到94分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_河南_35分到84分_nov2026_ceb0e140e2b6e55a5e73ec00",
+              "fileName": "胡源｜河南｜35分到84分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ceb0e140e2b6e55a5e73ec00.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ceb0e140e2b6e55a5e73ec00.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-ceb0e140e2b6e55a5e73ec00.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-ceb0e140e2b6e55a5e73ec00.jpg",
+              "province": "河南",
+              "scoreText": "35分到84分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_浙江_51分到100分_nov2026_90273a7d38b4185442014c5d",
+              "fileName": "胡源｜浙江｜51分到100分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-90273a7d38b4185442014c5d.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-90273a7d38b4185442014c5d.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-90273a7d38b4185442014c5d.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-90273a7d38b4185442014c5d.jpg",
+              "province": "浙江",
+              "scoreText": "51分到100分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -15242,6 +15418,127 @@ window.CASE_DATA = {
               "province": "湖南",
               "scoreText": "78分到109分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "胡源_云南_80分到100分_nov2026_4391e4e31e534da05c7aa024",
+              "fileName": "胡源｜云南｜80分到100分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4391e4e31e534da05c7aa024.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4391e4e31e534da05c7aa024.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-4391e4e31e534da05c7aa024.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-4391e4e31e534da05c7aa024.jpg",
+              "province": "云南",
+              "scoreText": "80分到100分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_山西_80分到102分_nov2026_663b77a7c57a29eece29dfde",
+              "fileName": "胡源｜山西｜80分到102分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-663b77a7c57a29eece29dfde.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-663b77a7c57a29eece29dfde.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-663b77a7c57a29eece29dfde.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-663b77a7c57a29eece29dfde.jpg",
+              "province": "山西",
+              "scoreText": "80分到102分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_广东_71分到90分_nov2026_54e6c79909eb8d2096df3a73",
+              "fileName": "胡源｜广东｜71分到90分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-54e6c79909eb8d2096df3a73.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-54e6c79909eb8d2096df3a73.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-54e6c79909eb8d2096df3a73.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-54e6c79909eb8d2096df3a73.jpg",
+              "province": "广东",
+              "scoreText": "71分到90分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江西_75分到93分_nov2026_988262c3344e23668cc21580",
+              "fileName": "胡源｜江西｜75分到93分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-988262c3344e23668cc21580.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-988262c3344e23668cc21580.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-988262c3344e23668cc21580.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-988262c3344e23668cc21580.jpg",
+              "province": "江西",
+              "scoreText": "75分到93分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_浙江_68分到90分_nov2026_5695cf2d53f4e612721cb7d8",
+              "fileName": "胡源｜浙江｜68分到90分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5695cf2d53f4e612721cb7d8.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5695cf2d53f4e612721cb7d8.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-5695cf2d53f4e612721cb7d8.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-5695cf2d53f4e612721cb7d8.jpg",
+              "province": "浙江",
+              "scoreText": "68分到90分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_浙江_85分到105分_nov2026_58577a7402272015b4336965",
+              "fileName": "胡源｜浙江｜85分到105分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-58577a7402272015b4336965.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-58577a7402272015b4336965.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-58577a7402272015b4336965.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-58577a7402272015b4336965.jpg",
+              "province": "浙江",
+              "scoreText": "85分到105分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_湖南_60分到83分_nov2026_a96fccda4d10a07b6943f697",
+              "fileName": "胡源｜湖南｜60分到83分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a96fccda4d10a07b6943f697.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-a96fccda4d10a07b6943f697.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-a96fccda4d10a07b6943f697.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-a96fccda4d10a07b6943f697.jpg",
+              "province": "湖南",
+              "scoreText": "60分到83分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_辽宁_76分到96分_nov2026_40bb355d355b1e4ae37be4fc",
+              "fileName": "胡源｜辽宁｜76分到96分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-40bb355d355b1e4ae37be4fc.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-40bb355d355b1e4ae37be4fc.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-40bb355d355b1e4ae37be4fc.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-40bb355d355b1e4ae37be4fc.jpg",
+              "province": "辽宁",
+              "scoreText": "76分到96分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_广东_65分到85分_nov2026_6eed1ff1bc1ca7a4bd4f0766",
+              "fileName": "胡源｜广东｜65分到85分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-6eed1ff1bc1ca7a4bd4f0766.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-6eed1ff1bc1ca7a4bd4f0766.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-6eed1ff1bc1ca7a4bd4f0766.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-6eed1ff1bc1ca7a4bd4f0766.jpg",
+              "province": "广东",
+              "scoreText": "65分到85分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江苏_65分到115分_nov2026_9c45a3639ef3dfe25117aff0",
+              "fileName": "胡源｜江苏｜65分到115分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-9c45a3639ef3dfe25117aff0.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-9c45a3639ef3dfe25117aff0.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-9c45a3639ef3dfe25117aff0.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-9c45a3639ef3dfe25117aff0.jpg",
+              "province": "江苏",
+              "scoreText": "65分到115分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_湖北_75分到115分_nov2026_427bc773c6cbef9992d21185",
+              "fileName": "胡源｜湖北｜75分到115分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-427bc773c6cbef9992d21185.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-427bc773c6cbef9992d21185.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-427bc773c6cbef9992d21185.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-427bc773c6cbef9992d21185.jpg",
+              "province": "湖北",
+              "scoreText": "75分到115分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -16327,6 +16624,149 @@ window.CASE_DATA = {
               "province": "安徽",
               "scoreText": "95分到118分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "胡源_内蒙古_90分到114分_nov2026_45015f5792709474553aa94e",
+              "fileName": "胡源｜内蒙古｜90分到114分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-45015f5792709474553aa94e.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-45015f5792709474553aa94e.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-45015f5792709474553aa94e.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-45015f5792709474553aa94e.jpg",
+              "province": "内蒙古",
+              "scoreText": "90分到114分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_内蒙古_90分到119分_nov2026_ccfd5a499b05941507c74637",
+              "fileName": "胡源｜内蒙古｜90分到119分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ccfd5a499b05941507c74637.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ccfd5a499b05941507c74637.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-ccfd5a499b05941507c74637.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-ccfd5a499b05941507c74637.jpg",
+              "province": "内蒙古",
+              "scoreText": "90分到119分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_广东_100分到121分_nov2026_06e9d292324bcfd0ed810167",
+              "fileName": "胡源｜广东｜100分到121分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-06e9d292324bcfd0ed810167.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-06e9d292324bcfd0ed810167.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-06e9d292324bcfd0ed810167.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-06e9d292324bcfd0ed810167.jpg",
+              "province": "广东",
+              "scoreText": "100分到121分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江苏_90分到115分_nov2026_d294b2e2886c6a0545f7ebf2",
+              "fileName": "胡源｜江苏｜90分到115分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-d294b2e2886c6a0545f7ebf2.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-d294b2e2886c6a0545f7ebf2.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-d294b2e2886c6a0545f7ebf2.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-d294b2e2886c6a0545f7ebf2.jpg",
+              "province": "江苏",
+              "scoreText": "90分到115分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江苏_95分到117.5分_nov2026_17532dbd093ee3f0b2ebec94",
+              "fileName": "胡源｜江苏｜95分到117.5分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-17532dbd093ee3f0b2ebec94.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-17532dbd093ee3f0b2ebec94.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-17532dbd093ee3f0b2ebec94.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-17532dbd093ee3f0b2ebec94.jpg",
+              "province": "江苏",
+              "scoreText": "95分到117.5分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江苏_95分到117分_nov2026_5fee72f9fcf085bb916c35ac",
+              "fileName": "胡源｜江苏｜95分到117分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5fee72f9fcf085bb916c35ac.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5fee72f9fcf085bb916c35ac.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-5fee72f9fcf085bb916c35ac.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-5fee72f9fcf085bb916c35ac.jpg",
+              "province": "江苏",
+              "scoreText": "95分到117分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_河南_90分到106分_nov2026_3241e7a1cfe74a53d7ac7feb",
+              "fileName": "胡源｜河南｜90分到106分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-3241e7a1cfe74a53d7ac7feb.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-3241e7a1cfe74a53d7ac7feb.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-3241e7a1cfe74a53d7ac7feb.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-3241e7a1cfe74a53d7ac7feb.jpg",
+              "province": "河南",
+              "scoreText": "90分到106分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_河南_95分到118分_nov2026_5f5a54f05fcd1f54fb6685fb",
+              "fileName": "胡源｜河南｜95分到118分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5f5a54f05fcd1f54fb6685fb.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-5f5a54f05fcd1f54fb6685fb.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-5f5a54f05fcd1f54fb6685fb.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-5f5a54f05fcd1f54fb6685fb.jpg",
+              "province": "河南",
+              "scoreText": "95分到118分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_浙江_100分到121分_nov2026_f6f48bb85e8823a28e646ada",
+              "fileName": "胡源｜浙江｜100分到121分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-f6f48bb85e8823a28e646ada.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-f6f48bb85e8823a28e646ada.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-f6f48bb85e8823a28e646ada.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-f6f48bb85e8823a28e646ada.jpg",
+              "province": "浙江",
+              "scoreText": "100分到121分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_福建_106分到128分_nov2026_7552a78b1be3f48eeb550d65",
+              "fileName": "胡源｜福建｜106分到128分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-7552a78b1be3f48eeb550d65.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-7552a78b1be3f48eeb550d65.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-7552a78b1be3f48eeb550d65.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-7552a78b1be3f48eeb550d65.jpg",
+              "province": "福建",
+              "scoreText": "106分到128分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_黑龙江_100分到121分_nov2026_c4cb37f6b6f9d27a7d95e047",
+              "fileName": "胡源｜黑龙江｜100分到121分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c4cb37f6b6f9d27a7d95e047.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c4cb37f6b6f9d27a7d95e047.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-c4cb37f6b6f9d27a7d95e047.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-c4cb37f6b6f9d27a7d95e047.jpg",
+              "province": "黑龙江",
+              "scoreText": "100分到121分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_山东_100分到120分_nov2026_cacbd37f8c5a15548c1778e6",
+              "fileName": "胡源｜山东｜100分到120分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-cacbd37f8c5a15548c1778e6.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-cacbd37f8c5a15548c1778e6.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-cacbd37f8c5a15548c1778e6.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-cacbd37f8c5a15548c1778e6.jpg",
+              "province": "山东",
+              "scoreText": "100分到120分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_山东_95分到139分_nov2026_01d98762603c6c9696e8f945",
+              "fileName": "胡源｜山东｜95分到139分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-01d98762603c6c9696e8f945.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-01d98762603c6c9696e8f945.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-01d98762603c6c9696e8f945.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-01d98762603c6c9696e8f945.jpg",
+              "province": "山东",
+              "scoreText": "95分到139分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -16705,6 +17145,72 @@ window.CASE_DATA = {
               "province": "江苏",
               "scoreText": "130分到142分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "胡源_四川_115分到134分_nov2026_747234e22f5284bb188314ad",
+              "fileName": "胡源｜四川｜115分到134分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-747234e22f5284bb188314ad.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-747234e22f5284bb188314ad.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-747234e22f5284bb188314ad.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-747234e22f5284bb188314ad.jpg",
+              "province": "四川",
+              "scoreText": "115分到134分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江西_120分到141分_nov2026_1e04210da2e638964fdb1413",
+              "fileName": "胡源｜江西｜120分到141分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1e04210da2e638964fdb1413.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-1e04210da2e638964fdb1413.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-1e04210da2e638964fdb1413.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-1e04210da2e638964fdb1413.jpg",
+              "province": "江西",
+              "scoreText": "120分到141分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_重庆_110分到133分_nov2026_22349a20381c6927d68131a1",
+              "fileName": "胡源｜重庆｜110分到133分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-22349a20381c6927d68131a1.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-22349a20381c6927d68131a1.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-22349a20381c6927d68131a1.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-22349a20381c6927d68131a1.jpg",
+              "province": "重庆",
+              "scoreText": "110分到133分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_山东_120分到141分_nov2026_2f442f871d7feb2ac53f1cc1",
+              "fileName": "胡源｜山东｜120分到141分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-2f442f871d7feb2ac53f1cc1.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-2f442f871d7feb2ac53f1cc1.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-2f442f871d7feb2ac53f1cc1.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-2f442f871d7feb2ac53f1cc1.jpg",
+              "province": "山东",
+              "scoreText": "120分到141分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_江西_112分到147分_nov2026_b13823ca3a9c3693c0481c1d",
+              "fileName": "胡源｜江西｜112分到147分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-b13823ca3a9c3693c0481c1d.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-b13823ca3a9c3693c0481c1d.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-b13823ca3a9c3693c0481c1d.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-b13823ca3a9c3693c0481c1d.jpg",
+              "province": "江西",
+              "scoreText": "112分到147分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "胡源_河南_130分到140分_nov2026_fb76c80d8a44a67dd1508a58",
+              "fileName": "胡源｜河南｜130分到140分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-fb76c80d8a44a67dd1508a58.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-fb76c80d8a44a67dd1508a58.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-fb76c80d8a44a67dd1508a58.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-fb76c80d8a44a67dd1508a58.jpg",
+              "province": "河南",
+              "scoreText": "130分到140分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -17955,6 +18461,17 @@ window.CASE_DATA = {
               "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/617d178b6807c39b.png",
               "province": "河南",
               "scoreText": "从65分到97分"
+            },
+            {
+              "name": "王冬亮_广东_87分到113分_nov2026_4a1202e7f39e4a8798d73103",
+              "fileName": "王冬亮｜广东｜87分到113分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4a1202e7f39e4a8798d73103.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-4a1202e7f39e4a8798d73103.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-4a1202e7f39e4a8798d73103.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-4a1202e7f39e4a8798d73103.jpg",
+              "province": "广东",
+              "scoreText": "87分到113分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -23390,6 +23907,17 @@ window.CASE_DATA = {
               "province": "福建",
               "scoreText": "58分到73分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "刘杰_甘肃_54分到96分_nov2026_05eb1df5bad5f4ed8f923ea9",
+              "fileName": "刘杰｜甘肃｜54分到96分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-05eb1df5bad5f4ed8f923ea9.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-05eb1df5bad5f4ed8f923ea9.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-05eb1df5bad5f4ed8f923ea9.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-05eb1df5bad5f4ed8f923ea9.jpg",
+              "province": "甘肃",
+              "scoreText": "54分到96分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -23937,6 +24465,28 @@ window.CASE_DATA = {
               "province": "天津",
               "scoreText": "60分到74分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "刘杰_宁夏_60分到81分_nov2026_53ec7980724492f4670724fe",
+              "fileName": "刘杰｜宁夏｜60分到81分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-53ec7980724492f4670724fe.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-53ec7980724492f4670724fe.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-53ec7980724492f4670724fe.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-53ec7980724492f4670724fe.jpg",
+              "province": "宁夏",
+              "scoreText": "60分到81分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "刘杰_安徽_60分到81分_nov2026_746bdb5287e59ef9f439339d",
+              "fileName": "刘杰｜安徽｜60分到81分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-746bdb5287e59ef9f439339d.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-746bdb5287e59ef9f439339d.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-746bdb5287e59ef9f439339d.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-746bdb5287e59ef9f439339d.jpg",
+              "province": "安徽",
+              "scoreText": "60分到81分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -24919,6 +25469,17 @@ window.CASE_DATA = {
               "province": "江西",
               "scoreText": "18分到29分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "莫荒年_吉林_35分到62分_nov2026_c4638ed1a7511f142d10a1ac",
+              "fileName": "莫荒年｜吉林｜35分到62分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c4638ed1a7511f142d10a1ac.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-c4638ed1a7511f142d10a1ac.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-c4638ed1a7511f142d10a1ac.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-c4638ed1a7511f142d10a1ac.jpg",
+              "province": "吉林",
+              "scoreText": "35分到62分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -25685,6 +26246,17 @@ window.CASE_DATA = {
               "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/92fb3af2bee56796.png",
               "province": "福建",
               "scoreText": "从45分到63分"
+            },
+            {
+              "name": "莫荒年_江苏_55分到80分_nov2026_da2646ece005c0a71a1f5cf7",
+              "fileName": "莫荒年｜江苏｜55分到80分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-da2646ece005c0a71a1f5cf7.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-da2646ece005c0a71a1f5cf7.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-da2646ece005c0a71a1f5cf7.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-da2646ece005c0a71a1f5cf7.jpg",
+              "province": "江苏",
+              "scoreText": "55分到80分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -26121,6 +26693,17 @@ window.CASE_DATA = {
               "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/e0ed5e45045b01c5.png",
               "province": "河南",
               "scoreText": "从60分到94分"
+            },
+            {
+              "name": "莫荒年_湖南_80分到94分_nov2026_91c1bbd78648b8bf6536c593",
+              "fileName": "莫荒年｜湖南｜80分到94分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-91c1bbd78648b8bf6536c593.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-91c1bbd78648b8bf6536c593.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-91c1bbd78648b8bf6536c593.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-91c1bbd78648b8bf6536c593.jpg",
+              "province": "湖南",
+              "scoreText": "80分到94分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -26257,6 +26840,17 @@ window.CASE_DATA = {
               "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/f11363115503f6ec.png",
               "province": "",
               "scoreText": "物理考试98分优异成绩"
+            },
+            {
+              "name": "莫荒年_江苏_85分到99分_nov2026_141445a321b3253e596fd9d4",
+              "fileName": "莫荒年｜江苏｜85分到99分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-141445a321b3253e596fd9d4.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-141445a321b3253e596fd9d4.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-141445a321b3253e596fd9d4.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-141445a321b3253e596fd9d4.jpg",
+              "province": "江苏",
+              "scoreText": "85分到99分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -27205,6 +27799,39 @@ window.CASE_DATA = {
               "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/71cd8bd010e974fe.png",
               "province": "浙江",
               "scoreText": "60分到80分"
+            },
+            {
+              "name": "宁志远_北京_80分到94分_nov2026_222f70918ea69889c58a5831",
+              "fileName": "宁志远｜北京｜80分到94分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-222f70918ea69889c58a5831.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-222f70918ea69889c58a5831.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-222f70918ea69889c58a5831.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-222f70918ea69889c58a5831.jpg",
+              "province": "北京",
+              "scoreText": "80分到94分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "宁志远_江西_70分到90分_nov2026_ba256376c32384809cdae6bb",
+              "fileName": "宁志远｜江西｜70分到90分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ba256376c32384809cdae6bb.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-ba256376c32384809cdae6bb.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-ba256376c32384809cdae6bb.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-ba256376c32384809cdae6bb.jpg",
+              "province": "江西",
+              "scoreText": "70分到90分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "宁志远_陕西_70分到83分_nov2026_53398dafd42ace6d70d8ae9f",
+              "fileName": "宁志远｜陕西｜70分到83分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-53398dafd42ace6d70d8ae9f.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-53398dafd42ace6d70d8ae9f.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-53398dafd42ace6d70d8ae9f.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-53398dafd42ace6d70d8ae9f.jpg",
+              "province": "陕西",
+              "scoreText": "70分到83分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -28179,6 +28806,28 @@ window.CASE_DATA = {
               "province": "浙江",
               "scoreText": "50分到70.5分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "李辉_内蒙古_55分到87分_nov2026_8acee5ab0b312ff28ebb6371",
+              "fileName": "李辉｜内蒙古｜55分到87分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-8acee5ab0b312ff28ebb6371.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-8acee5ab0b312ff28ebb6371.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-8acee5ab0b312ff28ebb6371.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-8acee5ab0b312ff28ebb6371.jpg",
+              "province": "内蒙古",
+              "scoreText": "55分到87分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "李辉_天津_40分到88.5分_nov2026_06c71e8d49a3735ba504c575",
+              "fileName": "李辉｜天津｜40分到88.5分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-06c71e8d49a3735ba504c575.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-06c71e8d49a3735ba504c575.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-06c71e8d49a3735ba504c575.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-06c71e8d49a3735ba504c575.jpg",
+              "province": "天津",
+              "scoreText": "40分到88.5分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -29258,6 +29907,17 @@ window.CASE_DATA = {
               "province": "广东",
               "scoreText": "67分到99分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "李辉_陕西_85分到97分_nov2026_b74931e84a93f73bd5a5864e",
+              "fileName": "李辉｜陕西｜85分到97分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-b74931e84a93f73bd5a5864e.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-b74931e84a93f73bd5a5864e.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-b74931e84a93f73bd5a5864e.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-b74931e84a93f73bd5a5864e.jpg",
+              "province": "陕西",
+              "scoreText": "85分到97分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },
@@ -38689,6 +39349,28 @@ window.CASE_DATA = {
               "province": "河南",
               "scoreText": "101分到116分",
               "importedAt": "2026-10-29"
+            },
+            {
+              "name": "杨文哲_安徽_101分到116分_nov2026_eb6e5965a32d03abd34a9567",
+              "fileName": "杨文哲｜安徽｜101分到116分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-eb6e5965a32d03abd34a9567.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-eb6e5965a32d03abd34a9567.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-eb6e5965a32d03abd34a9567.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-eb6e5965a32d03abd34a9567.jpg",
+              "province": "安徽",
+              "scoreText": "101分到116分",
+              "importedAt": "2026-11-26T00:00:00Z"
+            },
+            {
+              "name": "杨文哲_安徽_90分到125分_nov2026_862a89828386f30a2c1cdb1b",
+              "fileName": "杨文哲｜安徽｜90分到125分.jpg",
+              "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-862a89828386f30a2c1cdb1b.webp",
+              "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/nov2026-862a89828386f30a2c1cdb1b.webp",
+              "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/nov2026-862a89828386f30a2c1cdb1b.webp",
+              "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/nov2026-862a89828386f30a2c1cdb1b.jpg",
+              "province": "安徽",
+              "scoreText": "90分到125分",
+              "importedAt": "2026-11-26T00:00:00Z"
             }
           ]
         },

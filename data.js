@@ -6212,10 +6212,10 @@ window.CASE_DATA = {
         {
           "name": "大招",
           "fileName": "大招.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/dafac26c6321d5e0.webp",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/dafac26c6321d5e0.png"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=6a939ab89d0d",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=6a939ab89d0d",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/dafac26c6321d5e0.webp?v=6a939ab89d0d",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/dafac26c6321d5e0.png?v=6a939ab89d0d"
         },
         {
           "name": "优秀学员",
@@ -7041,10 +7041,10 @@ window.CASE_DATA = {
         {
           "name": "大招",
           "fileName": "大招.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/03d68efee2abedf5.webp",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/03d68efee2abedf5.png"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=291d445eb823",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=291d445eb823",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/03d68efee2abedf5.webp?v=291d445eb823",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/03d68efee2abedf5.png?v=291d445eb823"
         },
         {
           "name": "优秀学员",
@@ -22752,10 +22752,10 @@ window.CASE_DATA = {
         {
           "name": "优秀学员",
           "fileName": "优秀学员.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a6c9c4fe8b1ca0d2.webp",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a6c9c4fe8b1ca0d2.webp",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/a6c9c4fe8b1ca0d2.webp",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/a6c9c4fe8b1ca0d2.png"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a6c9c4fe8b1ca0d2.webp?v=5321d0723185",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a6c9c4fe8b1ca0d2.webp?v=5321d0723185",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/a6c9c4fe8b1ca0d2.webp?v=5321d0723185",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/a6c9c4fe8b1ca0d2.png?v=5321d0723185"
         },
         {
           "name": "提分案例",
@@ -27087,10 +27087,10 @@ window.CASE_DATA = {
         {
           "name": "优秀学员",
           "fileName": "优秀学员.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a355a38955a40179.webp",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a355a38955a40179.webp",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/a355a38955a40179.webp",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/a355a38955a40179.png"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a355a38955a40179.webp?v=57cef41f061a",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/a355a38955a40179.webp?v=57cef41f061a",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/a355a38955a40179.webp?v=57cef41f061a",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/a355a38955a40179.png?v=57cef41f061a"
         },
         {
           "name": "提分案例",

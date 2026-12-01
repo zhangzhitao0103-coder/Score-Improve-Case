@@ -6212,10 +6212,10 @@ window.CASE_DATA = {
         {
           "name": "大招",
           "fileName": "大招.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=6a939ab89d0d",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=6a939ab89d0d",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/dafac26c6321d5e0.webp?v=6a939ab89d0d",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/dafac26c6321d5e0.png?v=6a939ab89d0d"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=81a16ed63857",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/dafac26c6321d5e0.webp?v=81a16ed63857",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/dafac26c6321d5e0.webp?v=81a16ed63857",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/dafac26c6321d5e0.png?v=81a16ed63857"
         },
         {
           "name": "优秀学员",
@@ -7041,10 +7041,10 @@ window.CASE_DATA = {
         {
           "name": "大招",
           "fileName": "大招.png",
-          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=291d445eb823",
-          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=291d445eb823",
-          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/03d68efee2abedf5.webp?v=291d445eb823",
-          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/03d68efee2abedf5.png?v=291d445eb823"
+          "src": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=e78d45a79018",
+          "thumbUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/thumbs/03d68efee2abedf5.webp?v=e78d45a79018",
+          "previewUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/previews/03d68efee2abedf5.webp?v=e78d45a79018",
+          "imageUrl": "https://pub-d82b16008394428c95e42b68dcde148f.r2.dev/originals/03d68efee2abedf5.png?v=e78d45a79018"
         },
         {
           "name": "优秀学员",
